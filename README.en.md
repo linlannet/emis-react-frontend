@@ -1,36 +1,80 @@
 # emis-react-frontend
 
-#### Description
-企业多身份管理系统，基于REACT + TypeScript + UMI + AntDesign 框架实现用户统一管理前端工程
+[![License](https://img.shields.io/badge/license-Apache%202-green.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+![java version](https://img.shields.io/badge/JAVA-1.8-green.svg)
+![gitee star](https://gitee.com/linlannet/emis-react-frontend/badge/star.svg)
 
-#### Software Architecture
-Software architecture description
+## Introduction
 
-#### Installation
+Enterprise Multiple Identity System (EMIS), based on the framework of REACT+TypeScript+UMI+AntDesign, realizes the front-end project of unified user management.
+<br>
+The back-end project of Enterprise Multiple Identity System (EMIS) based on JAVA is based on Springboot, adopting the framework and security supporting the highest version of JAVA 1.8, adopting Mybatis framework for back-end data access, supporting a set of code adaptation of various databases, providing scaffolding to quickly generate Mapper, etc. In terms of warehouse functions, it draws lessons from mainstream SSO and IAM frameworks to realize unified user management. The front-end provides console management project, enterprise personal portal project and mobile application extension of VUE framework and REACT framework.
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+Back-end engineering path:
+**JAVA Back-end：** <a target="_blank">https://gitee.com/linlannet/emis-java-backend
 
-#### Instructions
+## Change Log
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### Contribution
-
-1.  Fork the repository
-2.  Create Feat_xxx branch
-3.  Commit your code
-4.  Create Pull Request
+[CHANGELOG](./CHANGELOG.md)
 
 
-#### Gitee Feature
+## Application effect
 
-1.  You can use Readme\_XXX.md to support different languages, such as Readme\_en.md, Readme\_zh.md
-2.  Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3.  Explore open source project [https://gitee.com/explore](https://gitee.com/explore)
-4.  The most valuable open source project [GVP](https://gitee.com/gvp)
-5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+**Guide to the use of EMIS ：** <a target="_blank">https://gitee.com/linlannet/emis-docs
+
+
+
+## Preparation
+
+- [node](http://nodejs.org/) and [git](https://git-scm.com/) - Project development environment
+- [React](https://react.dev/) - Familiar with react features
+- [TypeScript](https://www.typescriptlang.org/) - Familiar with the basic syntax of `TypeScript`
+- [Ant-Design](https://ant.design/docs/react/introduce/) - ui basic use
+- [Mock.js](https://github.com/nuysoft/Mock) - mockjs basic syntax
+
+
+## Install and use
+
+- Get the project code
+
+```bash
+git clone https://gitee.com/linlannet/emis-react-frontend.git
+```
+
+- Install dependencies
+
+```bash
+cd emis-react-frontend
+
+npm install
+
+```
+
+- run
+
+```bash
+npm serve
+```
+
+- build
+
+```bash
+npm build
+```
+
+## How to contribute
+
+You are very welcome to join！[Raise an issue](https://gitee.com/linlannet/emis-react-frontend/issues/new/choose) or submit a Pull Request。
+
+**Pull Request:**
+
+1. Fork code!
+2. Create your own branch: `git checkout -b feat/xxxx`
+3. Submit your changes: `git commit -am 'feat(function): add xxxxx'`
+4. Push your branch: `git push origin feat/xxxx`
+5. Submit`pull request`
+
+
+## License
+
+[Apache 2.0 © emis-react-frontend 2023](LICENSE)
